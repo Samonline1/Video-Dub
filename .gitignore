@@ -1,0 +1,33 @@
+# Virtual environment & local tools/models
+.venv/
+venv/
+tools/
+models/
+
+# Generated media & working files
+work/*
+!work/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+.DS_Store
+
+# Local build logs & notes
+docs/
+
+# User cookies & secrets
+cookies.txt
+*cookies*.txt
+.env
+.env.*
+
+# Stray media files
+*.mp4
+*.mp3
+*.wav
+*.m4a
