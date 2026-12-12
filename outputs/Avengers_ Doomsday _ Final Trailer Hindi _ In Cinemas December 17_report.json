@@ -1,0 +1,23 @@
+{
+  "url": "https://youtu.be/WwXD5OTlyHg?si=HAkD96x500g266g8",
+  "title": "Avengers: Doomsday | Final Trailer Hindi | In Cinemas December 17",
+  "source_duration_sec": 195.0,
+  "output_path": "C:\\Users\\lenovo ideapad\\Documents\\Video Dubbing\\outputs\\Avengers_ Doomsday _ Final Trailer Hindi _ In Cinemas December 17_dubbed.mp4",
+  "model": "small",
+  "compute_type": "int8",
+  "beam_size": 1,
+  "language": "hi",
+  "voice": "en-US-AriaNeural",
+  "segment_count": 30,
+  "initial_free_gb": 13.19,
+  "stage_times_sec": {
+    "Downloading video": 0.02,
+    "Extracting audio chunks": 2.16,
+    "Transcribing and translating speech": 0.02,
+    "Generating English speech": 2.22,
+    "Synchronizing audio": 2.08,
+    "Merging final video": 3.81
+  },
+  "total_time_sec": 10.32,
+  "total_time_hms": "00:00:10"
+}

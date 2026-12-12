@@ -1,0 +1,23 @@
+{
+  "url": "https://youtu.be/3RCFAZHs8R8",
+  "title": "Claude AI Full Course in 2 Hours: Everything You Need to Know (2026)",
+  "source_duration_sec": 7941.0,
+  "output_path": "C:\\Users\\lenovo ideapad\\Documents\\Video Dubbing\\outputs\\Claude AI Full Course in 2 Hours_ Everything You Need to Know (2026)_dubbed.mp4",
+  "model": "small",
+  "compute_type": "int8",
+  "beam_size": 1,
+  "language": "hi",
+  "voice": "en-US-AriaNeural",
+  "segment_count": 1812,
+  "initial_free_gb": 16.17,
+  "stage_times_sec": {
+    "Downloading video": 397.78,
+    "Extracting audio chunks": 15.33,
+    "Transcribing and translating speech": 1709.87,
+    "Generating English speech": 2117.14,
+    "Synchronizing audio": 1299.88,
+    "Merging final video": 234.84
+  },
+  "total_time_sec": 5774.85,
+  "total_time_hms": "01:36:15"
+}

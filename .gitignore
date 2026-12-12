@@ -9,6 +9,7 @@ work/*
 !work/.gitkeep
 outputs/*
 !outputs/.gitkeep
+!outputs/*.json
 
 # Python cache
 __pycache__/

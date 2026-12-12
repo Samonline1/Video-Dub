@@ -1,0 +1,23 @@
+{
+  "url": "https://youtu.be/ZCGuCyNSajQ?si=YOB4nQ6JLYCrJQA5",
+  "title": "WHAT IS THAT?? Monster?!? Yeti? BIG FOOT?! (GTA 6 Episode 2)",
+  "source_duration_sec": 2179.0,
+  "output_path": "C:\\Users\\lenovo ideapad\\Documents\\Video Dubbing\\outputs\\WHAT IS THAT_ Monster_!_ Yeti_ BIG FOOT_! (GTA 6 Episode 2)_dubbed.mp4",
+  "model": "small",
+  "compute_type": "int8",
+  "beam_size": 1,
+  "language": "hi",
+  "voice": "en-US-AriaNeural",
+  "segment_count": 1047,
+  "initial_free_gb": 16.89,
+  "stage_times_sec": {
+    "Downloading video": 118.57,
+    "Extracting audio chunks": 7.02,
+    "Transcribing and translating speech": 697.23,
+    "Generating English speech": 564.62,
+    "Synchronizing audio": 292.95,
+    "Merging final video": 92.88
+  },
+  "total_time_sec": 1773.28,
+  "total_time_hms": "00:29:33"
+}
